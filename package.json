@@ -1,0 +1,9 @@
+{
+  "name": "gorilla-box-lobby-server",
+  "version": "1.0.0",
+  "description": "Passes player positions around so everyone in the Gorilla Box lobby can see each other",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
